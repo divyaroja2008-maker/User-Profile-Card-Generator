@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>User Profile Card Generator</h1>
+        <p>Create your own profile card</p>
+
+        <form id="profileForm">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="bio">Bio</label>
+            <textarea id="bio" maxlength="200" placeholder="Write a short bio" required></textarea>
+
+            <label for="imageUrl">Image URL</label>
+            <input type="url" id="imageUrl" placeholder="https://example.com/image.jpg" required>
+
+            <button type="submit">Generate Profile</button>
+        </form>
+
+        <p id="message" role="status"></p>
+
+        <div id="profileCard" class="profile-card" hidden>
+            <img id="profileImage" src="" alt="Profile picture">
+            <h2 id="profileName"></h2>
+            <p id="profileBio"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
