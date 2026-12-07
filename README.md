@@ -1,46 +1,81 @@
-
 # User Profile Card Generator
 
+A simple and responsive web application that allows users to create professional profile cards by entering their name, bio, and profile image URL.
+
 ## Project Description
-User Profile Card Generator is a web application that allows users to enter their name, bio, and image URL to generate a personalized profile card.
+
+The User Profile Card Generator collects user information through an HTML form and sends it to a Flask backend using a POST request with JSON data. After successful validation, the application displays a styled profile card.
+
+## Features
+
+- User-friendly profile creation form
+- Name, bio, and image URL inputs
+- Backend validation using Flask
+- JSON-based POST request
+- Profile card generation
+- Responsive user interface
+- Error messages for invalid inputs
+- Safe display of user-provided text
 
 ## Technologies Used
+
 - HTML
 - CSS
 - JavaScript
 - Python
 - Flask
+- REST API
+- JSON
 
-## Features
-- User profile form
-- Flask backend with POST request
-- JSON data communication
-- Required field validation
-- Maximum bio length validation
-- HTTPS image URL validation
-- Dynamic profile card generation
-- Safe display of user input
+## Validation
 
-## How to Run
+- All fields are required.
+- Bio must not exceed 200 characters.
+- Image URL must start with `https://`.
 
-1. Install Python.
-2. Install Flask:
+## Live Demo
 
-   py -m pip install flask
+https://divyaroja2008-maker.github.io/User-Profile-Card-Generator/
 
-3. Open the project folder in VS Code.
-4. Run the application:
+## GitHub Repository
 
-   py app.py
+https://github.com/divyaroja2008-maker/User-Profile-Card-Generator
 
-5. Open this URL in your browser:
+## Backend Deployment
 
-   http://127.0.0.1:5000
+https://user-profile-card-generator-cuxz.onrender.com
 
 ## Project Structure
 
-- app.py
-- index.html
-- style.css
-- script.js
-- README.md
+```text
+User-Profile-Card-Generator/
+│
+├── app.py
+├── index.html
+├── style.css
+├── script.js
+├── requirements.txt
+├── README.md
+│
+└── screenshots/
+    ├── form.png
+    ├── profile-card.png
+    └── validation.png
+```
+
+## How to Run Locally
+
+1. Install Python.
+2. Install the required packages:
+
+   `py -m pip install -r requirements.txt`
+
+3. Start the Flask application:
+
+   `py app.py`
+
+4. Open `http://127.0.0.1:5000/` in your browser.
+
+## Author
+
+Developed as part of the Virtual Works Internship Task.
